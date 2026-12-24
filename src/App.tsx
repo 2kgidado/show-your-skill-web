@@ -1,4 +1,5 @@
-import { OpportunitiesHub, HubCategoryKey } from './components/OpportunitiesHub';
+import { OpportunitiesHub } from './components/OpportunitiesHub';
+import type { HubCategoryKey } from './components/OpportunitiesHub';
 import { useEffect, useState } from "react";
 import { api, API, RID, PID } from "./api";
 export function App() {
